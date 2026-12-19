@@ -6,14 +6,6 @@
 
 <h3 align="center">月が綺麗ですね</h3>
 
-<p align="center">
-Japanese Night Sky Theme
-</p>
-
-<p align="center">
-<i>"The moon is beautiful, isn't it?"</i> — a romantic Japanese expression.
-</p>
-
 ---
 
 ### Tech Stack
