@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF6B35&center=true&vCenter=true&width=640&height=40&lines=ALTOR;%E6%9C%88%E3%81%8C%E7%B6%A0%E3%81%84%E3%81%A7%E3%81%9B%E3%81%BD%3F;Japanese+Night+Sky" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF6B35&center=true&vCenter=true&width=640&height=40&lines=ALTOR;%E6%9C%88%E3%81%8C%E7%B6%A0%E3%81%84%E3%81%A7%E3%81%9B%E3%81%BD%3F;Moon" alt="Typing SVG" />
 </div>
 
 ---
