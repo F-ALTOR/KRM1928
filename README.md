@@ -1,18 +1,22 @@
 <div align="center">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=30&pause=1000&color=FF6B35&center=true&vCenter=true&width=720&height=55&lines=ALTOR;%E6%9C%88%E3%81%8C%E7%B6%A0%E3%81%84%E3%81%A7%E3%81%9B%E3%81%BD%3F;Japanese+Night+Sky" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1000&color=FF6B35&center=true&vCenter=true&width=640&height=40&lines=ALTOR;%E6%9C%88%E3%81%8C%E7%B6%A0%E3%81%84%E3%81%A7%E3%81%9B%E3%81%BD%3F;Japanese+Night+Sky" alt="Typing SVG" />
 </div>
 
 ---
 
-## 月が綺麗ですね
+<h3 align="center">月が綺麗ですね</h3>
 
-**Japanese Night Sky Theme**
+<p align="center">
+Japanese Night Sky Theme
+</p>
 
-*"The moon is beautiful, isn't it?"* — a romantic Japanese expression.
+<p align="center">
+<i>"The moon is beautiful, isn't it?"</i> — a romantic Japanese expression.
+</p>
 
 ---
 
-### 🌙 Tech Stack
+### Tech Stack
 
 <p>
 <img src="https://img.shields.io/badge/Python-FF6B35?style=flat-square&logo=python&logoColor=white" alt="Python" />
@@ -26,11 +30,11 @@
 
 ---
 
-### 🚀 Projects
+### Projects
 
-| Project | Status |
-|---------|--------|
-| 🎛️ ODVC | In progress |
-| 🎹 hand_synt | Early stage |
-| 🎯 Gimbal-Tracker | Archived |
-| 🧩 dlib Wheels | Available |
+<table>
+<tr><td>ODVC</td><td>In progress</td></tr>
+<tr><td>hand_synt</td><td>Early stage</td></tr>
+<tr><td>Gimbal-Tracker</td><td>Archived</td></tr>
+<tr><td>dlib Wheels</td><td>Available</td></tr>
+</table>
